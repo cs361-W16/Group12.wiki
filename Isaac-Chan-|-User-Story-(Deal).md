@@ -1,4 +1,4 @@
-Deal
+**Deal**
 
 **Story** - As a player I want to deal shuffled cards when I'm out of moves so I can proceed with the game. 
 
